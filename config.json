@@ -1,0 +1,57 @@
+{
+  "targets": {
+    "gemini": {
+      "commands": [
+        "gemini"
+      ],
+      "friendlyName": "Gemini CLI",
+      "install": {
+        "npm": "@google/gemini-cli"
+      },
+      "notes": "No official npm Gemini CLI exists. Provide your own 'gemini' CLI in PATH if you have one.",
+      "env": [
+        "GEMINI_API_KEY"
+      ]
+    },
+    "claude": {
+      "commands": [
+        "claude",
+        "claude-code",
+        "claude-dev",
+        "anthropic",
+        "claude-cli"
+      ],
+      "friendlyName": "Claude CLI",
+      "install": {
+        "npm": "@anthropic-ai/claude-code"
+      },
+      "notes": "Requires CLAUDE_API_KEY",
+      "env": [
+        "CLAUDE_API_KEY"
+      ]
+    },
+    "grok": {
+      "commands": [
+        "grok",
+        "grok-cli",
+        "xai"
+      ],
+      "friendlyName": "Grok CLI",
+      "install": {
+        "npm": "grok-cli"
+      },
+      "notes": "Requires XAI_API_KEY or GROK_API_KEY depending on the tool",
+      "envAny": [
+        "GROK_API_KEY",
+        "XAI_API_KEY"
+      ]
+    },
+    "chatgpt": {
+      "commands": ["openai", "chatgpt", "chatgpt-cli"],
+      "friendlyName": "ChatGPT CLI",
+      "install": { "npm": "openai" },
+      "notes": "Uses OPENAI_API_KEY for openai; TOKEN for chatgpt-cli fallback.",
+      "envAny": ["OPENAI_API_KEY", "TOKEN"]
+    }
+  }
+}

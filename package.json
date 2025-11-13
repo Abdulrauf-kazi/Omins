@@ -1,0 +1,45 @@
+{
+  "name": "omnis-cli",
+  "version": "0.1.0",
+  "description": "Omnis: a universal wrapper to launch AI CLIs (Gemini, Claude, Grok, ChatGPT/OpenX) with a single command",
+  "bin": {
+    "omnis": "bin/omnis.js",
+    "gemini": "bin/aliases/gemini.js",
+    "claude": "bin/aliases/claude.js",
+    "grok": "bin/aliases/grok.js",
+    "chatgpt": "bin/aliases/chatgpt.js",
+    "openx": "bin/aliases/openx.js"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "config.json",
+    "README.md"
+  ],
+  "keywords": [
+    "cli",
+    "ai",
+    "gemini",
+    "claude",
+    "grok",
+    "chatgpt",
+    "openx",
+    "universal",
+    "wrapper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "preferGlobal": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "funding": "https://github.com/sponsors/",
+  "bugs": {
+    "url": "https://github.com/yourname/omnis-cli/issues"
+  },
+  "homepage": "https://github.com/yourname/omnis-cli#readme"
+}
